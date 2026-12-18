@@ -1,0 +1,2238 @@
+record_id,cluster,segment
+1,1,High-value shoppers
+2,1,High-value shoppers
+3,0,Value / light shoppers
+4,0,Value / light shoppers
+5,0,Value / light shoppers
+6,1,High-value shoppers
+7,1,High-value shoppers
+8,0,Value / light shoppers
+9,1,High-value shoppers
+10,1,High-value shoppers
+11,1,High-value shoppers
+12,0,Value / light shoppers
+13,1,High-value shoppers
+14,0,Value / light shoppers
+15,1,High-value shoppers
+16,0,Value / light shoppers
+17,0,Value / light shoppers
+18,0,Value / light shoppers
+19,0,Value / light shoppers
+20,0,Value / light shoppers
+21,0,Value / light shoppers
+22,0,Value / light shoppers
+23,0,Value / light shoppers
+24,0,Value / light shoppers
+25,1,High-value shoppers
+26,0,Value / light shoppers
+27,1,High-value shoppers
+28,1,High-value shoppers
+29,0,Value / light shoppers
+30,1,High-value shoppers
+31,0,Value / light shoppers
+32,1,High-value shoppers
+33,0,Value / light shoppers
+34,0,Value / light shoppers
+35,0,Value / light shoppers
+36,1,High-value shoppers
+37,1,High-value shoppers
+38,0,Value / light shoppers
+39,1,High-value shoppers
+40,1,High-value shoppers
+41,0,Value / light shoppers
+42,1,High-value shoppers
+43,1,High-value shoppers
+44,0,Value / light shoppers
+45,0,Value / light shoppers
+46,1,High-value shoppers
+47,0,Value / light shoppers
+48,1,High-value shoppers
+49,1,High-value shoppers
+50,0,Value / light shoppers
+51,0,Value / light shoppers
+52,1,High-value shoppers
+53,0,Value / light shoppers
+54,1,High-value shoppers
+55,0,Value / light shoppers
+56,0,Value / light shoppers
+57,0,Value / light shoppers
+58,0,Value / light shoppers
+59,1,High-value shoppers
+60,1,High-value shoppers
+61,0,Value / light shoppers
+62,0,Value / light shoppers
+63,0,Value / light shoppers
+64,0,Value / light shoppers
+65,0,Value / light shoppers
+66,0,Value / light shoppers
+67,1,High-value shoppers
+68,1,High-value shoppers
+69,0,Value / light shoppers
+70,0,Value / light shoppers
+71,1,High-value shoppers
+72,1,High-value shoppers
+73,0,Value / light shoppers
+74,0,Value / light shoppers
+75,1,High-value shoppers
+76,1,High-value shoppers
+77,0,Value / light shoppers
+78,1,High-value shoppers
+79,1,High-value shoppers
+80,0,Value / light shoppers
+81,1,High-value shoppers
+82,1,High-value shoppers
+83,0,Value / light shoppers
+84,1,High-value shoppers
+85,0,Value / light shoppers
+86,0,Value / light shoppers
+87,0,Value / light shoppers
+88,0,Value / light shoppers
+89,1,High-value shoppers
+90,0,Value / light shoppers
+91,0,Value / light shoppers
+92,1,High-value shoppers
+93,0,Value / light shoppers
+94,1,High-value shoppers
+95,1,High-value shoppers
+96,0,Value / light shoppers
+97,0,Value / light shoppers
+98,0,Value / light shoppers
+99,1,High-value shoppers
+100,1,High-value shoppers
+101,1,High-value shoppers
+102,1,High-value shoppers
+103,0,Value / light shoppers
+104,0,Value / light shoppers
+105,0,Value / light shoppers
+106,1,High-value shoppers
+107,1,High-value shoppers
+108,1,High-value shoppers
+109,1,High-value shoppers
+110,1,High-value shoppers
+111,1,High-value shoppers
+112,0,Value / light shoppers
+113,0,Value / light shoppers
+114,0,Value / light shoppers
+115,0,Value / light shoppers
+116,1,High-value shoppers
+117,1,High-value shoppers
+118,1,High-value shoppers
+119,1,High-value shoppers
+120,1,High-value shoppers
+121,1,High-value shoppers
+122,1,High-value shoppers
+123,0,Value / light shoppers
+124,0,Value / light shoppers
+125,0,Value / light shoppers
+126,0,Value / light shoppers
+127,0,Value / light shoppers
+128,1,High-value shoppers
+129,1,High-value shoppers
+130,1,High-value shoppers
+131,1,High-value shoppers
+132,1,High-value shoppers
+133,0,Value / light shoppers
+134,0,Value / light shoppers
+135,1,High-value shoppers
+136,1,High-value shoppers
+137,0,Value / light shoppers
+138,1,High-value shoppers
+139,0,Value / light shoppers
+140,0,Value / light shoppers
+141,0,Value / light shoppers
+142,1,High-value shoppers
+143,1,High-value shoppers
+144,1,High-value shoppers
+145,0,Value / light shoppers
+146,0,Value / light shoppers
+147,0,Value / light shoppers
+148,0,Value / light shoppers
+149,0,Value / light shoppers
+150,1,High-value shoppers
+151,1,High-value shoppers
+152,1,High-value shoppers
+153,1,High-value shoppers
+154,0,Value / light shoppers
+155,1,High-value shoppers
+156,0,Value / light shoppers
+157,0,Value / light shoppers
+158,0,Value / light shoppers
+159,0,Value / light shoppers
+160,0,Value / light shoppers
+161,1,High-value shoppers
+162,0,Value / light shoppers
+163,0,Value / light shoppers
+164,1,High-value shoppers
+165,0,Value / light shoppers
+166,0,Value / light shoppers
+167,1,High-value shoppers
+168,1,High-value shoppers
+169,0,Value / light shoppers
+170,1,High-value shoppers
+171,1,High-value shoppers
+172,0,Value / light shoppers
+173,0,Value / light shoppers
+174,1,High-value shoppers
+175,1,High-value shoppers
+176,1,High-value shoppers
+177,0,Value / light shoppers
+178,1,High-value shoppers
+179,0,Value / light shoppers
+180,0,Value / light shoppers
+181,0,Value / light shoppers
+182,0,Value / light shoppers
+183,0,Value / light shoppers
+184,1,High-value shoppers
+185,0,Value / light shoppers
+186,0,Value / light shoppers
+187,0,Value / light shoppers
+188,1,High-value shoppers
+189,1,High-value shoppers
+190,0,Value / light shoppers
+191,1,High-value shoppers
+192,1,High-value shoppers
+193,0,Value / light shoppers
+194,1,High-value shoppers
+195,1,High-value shoppers
+196,1,High-value shoppers
+197,1,High-value shoppers
+198,1,High-value shoppers
+199,0,Value / light shoppers
+200,1,High-value shoppers
+201,1,High-value shoppers
+202,1,High-value shoppers
+203,1,High-value shoppers
+204,0,Value / light shoppers
+205,0,Value / light shoppers
+206,0,Value / light shoppers
+207,0,Value / light shoppers
+208,0,Value / light shoppers
+209,1,High-value shoppers
+210,0,Value / light shoppers
+211,1,High-value shoppers
+212,0,Value / light shoppers
+213,0,Value / light shoppers
+214,0,Value / light shoppers
+215,0,Value / light shoppers
+216,0,Value / light shoppers
+217,1,High-value shoppers
+218,0,Value / light shoppers
+219,0,Value / light shoppers
+220,1,High-value shoppers
+221,0,Value / light shoppers
+222,0,Value / light shoppers
+223,1,High-value shoppers
+224,1,High-value shoppers
+225,0,Value / light shoppers
+226,1,High-value shoppers
+227,1,High-value shoppers
+228,1,High-value shoppers
+229,0,Value / light shoppers
+230,0,Value / light shoppers
+231,1,High-value shoppers
+232,1,High-value shoppers
+233,0,Value / light shoppers
+234,0,Value / light shoppers
+235,0,Value / light shoppers
+236,0,Value / light shoppers
+237,0,Value / light shoppers
+238,0,Value / light shoppers
+239,1,High-value shoppers
+240,0,Value / light shoppers
+241,1,High-value shoppers
+242,0,Value / light shoppers
+243,0,Value / light shoppers
+244,1,High-value shoppers
+245,0,Value / light shoppers
+246,0,Value / light shoppers
+247,0,Value / light shoppers
+248,0,Value / light shoppers
+249,1,High-value shoppers
+250,1,High-value shoppers
+251,0,Value / light shoppers
+252,1,High-value shoppers
+253,0,Value / light shoppers
+254,1,High-value shoppers
+255,0,Value / light shoppers
+256,0,Value / light shoppers
+257,1,High-value shoppers
+258,1,High-value shoppers
+259,1,High-value shoppers
+260,1,High-value shoppers
+261,1,High-value shoppers
+262,0,Value / light shoppers
+263,0,Value / light shoppers
+264,1,High-value shoppers
+265,0,Value / light shoppers
+266,0,Value / light shoppers
+267,0,Value / light shoppers
+268,0,Value / light shoppers
+269,0,Value / light shoppers
+270,1,High-value shoppers
+271,0,Value / light shoppers
+272,0,Value / light shoppers
+273,1,High-value shoppers
+274,0,Value / light shoppers
+275,1,High-value shoppers
+276,1,High-value shoppers
+277,0,Value / light shoppers
+278,1,High-value shoppers
+279,0,Value / light shoppers
+280,0,Value / light shoppers
+281,0,Value / light shoppers
+282,0,Value / light shoppers
+283,0,Value / light shoppers
+284,1,High-value shoppers
+285,0,Value / light shoppers
+286,1,High-value shoppers
+287,0,Value / light shoppers
+288,0,Value / light shoppers
+289,1,High-value shoppers
+290,1,High-value shoppers
+291,1,High-value shoppers
+292,1,High-value shoppers
+293,1,High-value shoppers
+294,1,High-value shoppers
+295,0,Value / light shoppers
+296,1,High-value shoppers
+297,0,Value / light shoppers
+298,0,Value / light shoppers
+299,1,High-value shoppers
+300,0,Value / light shoppers
+301,1,High-value shoppers
+302,1,High-value shoppers
+303,1,High-value shoppers
+304,0,Value / light shoppers
+305,0,Value / light shoppers
+306,1,High-value shoppers
+307,0,Value / light shoppers
+308,1,High-value shoppers
+309,1,High-value shoppers
+310,0,Value / light shoppers
+311,0,Value / light shoppers
+312,0,Value / light shoppers
+313,0,Value / light shoppers
+314,1,High-value shoppers
+315,1,High-value shoppers
+316,0,Value / light shoppers
+317,1,High-value shoppers
+318,1,High-value shoppers
+319,0,Value / light shoppers
+320,1,High-value shoppers
+321,0,Value / light shoppers
+322,0,Value / light shoppers
+323,0,Value / light shoppers
+324,1,High-value shoppers
+325,0,Value / light shoppers
+326,1,High-value shoppers
+327,1,High-value shoppers
+328,0,Value / light shoppers
+329,0,Value / light shoppers
+330,0,Value / light shoppers
+331,1,High-value shoppers
+332,0,Value / light shoppers
+333,0,Value / light shoppers
+334,0,Value / light shoppers
+335,1,High-value shoppers
+336,1,High-value shoppers
+337,0,Value / light shoppers
+338,0,Value / light shoppers
+339,1,High-value shoppers
+340,1,High-value shoppers
+341,1,High-value shoppers
+342,1,High-value shoppers
+343,1,High-value shoppers
+344,1,High-value shoppers
+345,1,High-value shoppers
+346,0,Value / light shoppers
+347,0,Value / light shoppers
+348,0,Value / light shoppers
+349,1,High-value shoppers
+350,0,Value / light shoppers
+351,0,Value / light shoppers
+352,0,Value / light shoppers
+353,0,Value / light shoppers
+354,1,High-value shoppers
+355,0,Value / light shoppers
+356,0,Value / light shoppers
+357,0,Value / light shoppers
+358,0,Value / light shoppers
+359,0,Value / light shoppers
+360,1,High-value shoppers
+361,0,Value / light shoppers
+362,1,High-value shoppers
+363,0,Value / light shoppers
+364,0,Value / light shoppers
+365,0,Value / light shoppers
+366,0,Value / light shoppers
+367,0,Value / light shoppers
+368,0,Value / light shoppers
+369,0,Value / light shoppers
+370,0,Value / light shoppers
+371,1,High-value shoppers
+372,0,Value / light shoppers
+373,0,Value / light shoppers
+374,0,Value / light shoppers
+375,0,Value / light shoppers
+376,0,Value / light shoppers
+377,1,High-value shoppers
+378,0,Value / light shoppers
+379,0,Value / light shoppers
+380,0,Value / light shoppers
+381,0,Value / light shoppers
+382,0,Value / light shoppers
+383,1,High-value shoppers
+384,0,Value / light shoppers
+385,0,Value / light shoppers
+386,1,High-value shoppers
+387,0,Value / light shoppers
+388,0,Value / light shoppers
+389,1,High-value shoppers
+390,1,High-value shoppers
+391,0,Value / light shoppers
+392,0,Value / light shoppers
+393,0,Value / light shoppers
+394,0,Value / light shoppers
+395,0,Value / light shoppers
+396,0,Value / light shoppers
+397,1,High-value shoppers
+398,0,Value / light shoppers
+399,0,Value / light shoppers
+400,1,High-value shoppers
+401,1,High-value shoppers
+402,0,Value / light shoppers
+403,1,High-value shoppers
+404,1,High-value shoppers
+405,1,High-value shoppers
+406,1,High-value shoppers
+407,0,Value / light shoppers
+408,1,High-value shoppers
+409,1,High-value shoppers
+410,1,High-value shoppers
+411,1,High-value shoppers
+412,1,High-value shoppers
+413,0,Value / light shoppers
+414,0,Value / light shoppers
+415,1,High-value shoppers
+416,1,High-value shoppers
+417,1,High-value shoppers
+418,0,Value / light shoppers
+419,0,Value / light shoppers
+420,1,High-value shoppers
+421,0,Value / light shoppers
+422,1,High-value shoppers
+423,0,Value / light shoppers
+424,1,High-value shoppers
+425,0,Value / light shoppers
+426,1,High-value shoppers
+427,1,High-value shoppers
+428,0,Value / light shoppers
+429,1,High-value shoppers
+430,0,Value / light shoppers
+431,1,High-value shoppers
+432,0,Value / light shoppers
+433,1,High-value shoppers
+434,1,High-value shoppers
+435,1,High-value shoppers
+436,1,High-value shoppers
+437,1,High-value shoppers
+438,1,High-value shoppers
+439,1,High-value shoppers
+440,0,Value / light shoppers
+441,0,Value / light shoppers
+442,1,High-value shoppers
+443,0,Value / light shoppers
+444,1,High-value shoppers
+445,1,High-value shoppers
+446,0,Value / light shoppers
+447,0,Value / light shoppers
+448,0,Value / light shoppers
+449,0,Value / light shoppers
+450,1,High-value shoppers
+451,1,High-value shoppers
+452,0,Value / light shoppers
+453,1,High-value shoppers
+454,0,Value / light shoppers
+455,0,Value / light shoppers
+456,0,Value / light shoppers
+457,0,Value / light shoppers
+458,0,Value / light shoppers
+459,0,Value / light shoppers
+460,0,Value / light shoppers
+461,0,Value / light shoppers
+462,1,High-value shoppers
+463,0,Value / light shoppers
+464,0,Value / light shoppers
+465,0,Value / light shoppers
+466,1,High-value shoppers
+467,0,Value / light shoppers
+468,0,Value / light shoppers
+469,0,Value / light shoppers
+470,1,High-value shoppers
+471,1,High-value shoppers
+472,1,High-value shoppers
+473,1,High-value shoppers
+474,0,Value / light shoppers
+475,0,Value / light shoppers
+476,0,Value / light shoppers
+477,1,High-value shoppers
+478,0,Value / light shoppers
+479,0,Value / light shoppers
+480,0,Value / light shoppers
+481,0,Value / light shoppers
+482,0,Value / light shoppers
+483,1,High-value shoppers
+484,1,High-value shoppers
+485,1,High-value shoppers
+486,1,High-value shoppers
+487,1,High-value shoppers
+488,1,High-value shoppers
+489,1,High-value shoppers
+490,1,High-value shoppers
+491,1,High-value shoppers
+492,1,High-value shoppers
+493,1,High-value shoppers
+494,1,High-value shoppers
+495,0,Value / light shoppers
+496,1,High-value shoppers
+497,0,Value / light shoppers
+498,1,High-value shoppers
+499,1,High-value shoppers
+500,0,Value / light shoppers
+501,1,High-value shoppers
+502,1,High-value shoppers
+503,1,High-value shoppers
+504,0,Value / light shoppers
+505,0,Value / light shoppers
+506,1,High-value shoppers
+507,0,Value / light shoppers
+508,0,Value / light shoppers
+509,0,Value / light shoppers
+510,0,Value / light shoppers
+511,0,Value / light shoppers
+512,0,Value / light shoppers
+513,1,High-value shoppers
+514,0,Value / light shoppers
+515,0,Value / light shoppers
+516,0,Value / light shoppers
+517,1,High-value shoppers
+518,1,High-value shoppers
+519,1,High-value shoppers
+520,0,Value / light shoppers
+521,0,Value / light shoppers
+522,1,High-value shoppers
+523,0,Value / light shoppers
+524,1,High-value shoppers
+525,0,Value / light shoppers
+526,0,Value / light shoppers
+527,0,Value / light shoppers
+528,1,High-value shoppers
+529,0,Value / light shoppers
+530,0,Value / light shoppers
+531,0,Value / light shoppers
+532,1,High-value shoppers
+533,1,High-value shoppers
+534,1,High-value shoppers
+535,1,High-value shoppers
+536,1,High-value shoppers
+537,1,High-value shoppers
+538,0,Value / light shoppers
+539,1,High-value shoppers
+540,0,Value / light shoppers
+541,0,Value / light shoppers
+542,0,Value / light shoppers
+543,1,High-value shoppers
+544,0,Value / light shoppers
+545,0,Value / light shoppers
+546,0,Value / light shoppers
+547,0,Value / light shoppers
+548,0,Value / light shoppers
+549,0,Value / light shoppers
+550,0,Value / light shoppers
+551,0,Value / light shoppers
+552,0,Value / light shoppers
+553,1,High-value shoppers
+554,1,High-value shoppers
+555,1,High-value shoppers
+556,1,High-value shoppers
+557,0,Value / light shoppers
+558,1,High-value shoppers
+559,1,High-value shoppers
+560,1,High-value shoppers
+561,1,High-value shoppers
+562,0,Value / light shoppers
+563,0,Value / light shoppers
+564,0,Value / light shoppers
+565,0,Value / light shoppers
+566,1,High-value shoppers
+567,0,Value / light shoppers
+568,0,Value / light shoppers
+569,0,Value / light shoppers
+570,0,Value / light shoppers
+571,0,Value / light shoppers
+572,1,High-value shoppers
+573,0,Value / light shoppers
+574,1,High-value shoppers
+575,1,High-value shoppers
+576,0,Value / light shoppers
+577,1,High-value shoppers
+578,0,Value / light shoppers
+579,1,High-value shoppers
+580,1,High-value shoppers
+581,0,Value / light shoppers
+582,0,Value / light shoppers
+583,1,High-value shoppers
+584,1,High-value shoppers
+585,1,High-value shoppers
+586,0,Value / light shoppers
+587,1,High-value shoppers
+588,1,High-value shoppers
+589,1,High-value shoppers
+590,0,Value / light shoppers
+591,0,Value / light shoppers
+592,0,Value / light shoppers
+593,1,High-value shoppers
+594,0,Value / light shoppers
+595,0,Value / light shoppers
+596,0,Value / light shoppers
+597,0,Value / light shoppers
+598,1,High-value shoppers
+599,0,Value / light shoppers
+600,0,Value / light shoppers
+601,0,Value / light shoppers
+602,1,High-value shoppers
+603,0,Value / light shoppers
+604,1,High-value shoppers
+605,0,Value / light shoppers
+606,1,High-value shoppers
+607,1,High-value shoppers
+608,0,Value / light shoppers
+609,0,Value / light shoppers
+610,0,Value / light shoppers
+611,0,Value / light shoppers
+612,1,High-value shoppers
+613,1,High-value shoppers
+614,1,High-value shoppers
+615,1,High-value shoppers
+616,1,High-value shoppers
+617,0,Value / light shoppers
+618,1,High-value shoppers
+619,1,High-value shoppers
+620,0,Value / light shoppers
+621,0,Value / light shoppers
+622,1,High-value shoppers
+623,1,High-value shoppers
+624,1,High-value shoppers
+625,0,Value / light shoppers
+626,0,Value / light shoppers
+627,0,Value / light shoppers
+628,0,Value / light shoppers
+629,1,High-value shoppers
+630,0,Value / light shoppers
+631,0,Value / light shoppers
+632,0,Value / light shoppers
+633,1,High-value shoppers
+634,0,Value / light shoppers
+635,1,High-value shoppers
+636,1,High-value shoppers
+637,1,High-value shoppers
+638,0,Value / light shoppers
+639,1,High-value shoppers
+640,1,High-value shoppers
+641,1,High-value shoppers
+642,1,High-value shoppers
+643,0,Value / light shoppers
+644,0,Value / light shoppers
+645,0,Value / light shoppers
+646,0,Value / light shoppers
+647,0,Value / light shoppers
+648,0,Value / light shoppers
+649,0,Value / light shoppers
+650,0,Value / light shoppers
+651,1,High-value shoppers
+652,1,High-value shoppers
+653,1,High-value shoppers
+654,0,Value / light shoppers
+655,1,High-value shoppers
+656,0,Value / light shoppers
+657,1,High-value shoppers
+658,1,High-value shoppers
+659,0,Value / light shoppers
+660,1,High-value shoppers
+661,1,High-value shoppers
+662,0,Value / light shoppers
+663,0,Value / light shoppers
+664,0,Value / light shoppers
+665,0,Value / light shoppers
+666,0,Value / light shoppers
+667,1,High-value shoppers
+668,0,Value / light shoppers
+669,1,High-value shoppers
+670,1,High-value shoppers
+671,1,High-value shoppers
+672,1,High-value shoppers
+673,1,High-value shoppers
+674,1,High-value shoppers
+675,0,Value / light shoppers
+676,0,Value / light shoppers
+677,0,Value / light shoppers
+678,1,High-value shoppers
+679,1,High-value shoppers
+680,0,Value / light shoppers
+681,1,High-value shoppers
+682,1,High-value shoppers
+683,1,High-value shoppers
+684,0,Value / light shoppers
+685,1,High-value shoppers
+686,1,High-value shoppers
+687,1,High-value shoppers
+688,1,High-value shoppers
+689,0,Value / light shoppers
+690,0,Value / light shoppers
+691,1,High-value shoppers
+692,0,Value / light shoppers
+693,0,Value / light shoppers
+694,0,Value / light shoppers
+695,1,High-value shoppers
+696,1,High-value shoppers
+697,1,High-value shoppers
+698,1,High-value shoppers
+699,0,Value / light shoppers
+700,0,Value / light shoppers
+701,0,Value / light shoppers
+702,0,Value / light shoppers
+703,0,Value / light shoppers
+704,0,Value / light shoppers
+705,1,High-value shoppers
+706,0,Value / light shoppers
+707,0,Value / light shoppers
+708,0,Value / light shoppers
+709,0,Value / light shoppers
+710,1,High-value shoppers
+711,1,High-value shoppers
+712,1,High-value shoppers
+713,0,Value / light shoppers
+714,0,Value / light shoppers
+715,0,Value / light shoppers
+716,0,Value / light shoppers
+717,0,Value / light shoppers
+718,0,Value / light shoppers
+719,1,High-value shoppers
+720,0,Value / light shoppers
+721,0,Value / light shoppers
+722,1,High-value shoppers
+723,0,Value / light shoppers
+724,1,High-value shoppers
+725,0,Value / light shoppers
+726,0,Value / light shoppers
+727,0,Value / light shoppers
+728,0,Value / light shoppers
+729,0,Value / light shoppers
+730,0,Value / light shoppers
+731,0,Value / light shoppers
+732,0,Value / light shoppers
+733,1,High-value shoppers
+734,1,High-value shoppers
+735,0,Value / light shoppers
+736,0,Value / light shoppers
+737,0,Value / light shoppers
+738,1,High-value shoppers
+739,1,High-value shoppers
+740,0,Value / light shoppers
+741,1,High-value shoppers
+742,1,High-value shoppers
+743,0,Value / light shoppers
+744,1,High-value shoppers
+745,0,Value / light shoppers
+746,1,High-value shoppers
+747,0,Value / light shoppers
+748,0,Value / light shoppers
+749,1,High-value shoppers
+750,0,Value / light shoppers
+751,0,Value / light shoppers
+752,0,Value / light shoppers
+753,0,Value / light shoppers
+754,0,Value / light shoppers
+755,1,High-value shoppers
+756,0,Value / light shoppers
+757,0,Value / light shoppers
+758,0,Value / light shoppers
+759,1,High-value shoppers
+760,0,Value / light shoppers
+761,1,High-value shoppers
+762,1,High-value shoppers
+763,0,Value / light shoppers
+764,1,High-value shoppers
+765,1,High-value shoppers
+766,0,Value / light shoppers
+767,0,Value / light shoppers
+768,0,Value / light shoppers
+769,1,High-value shoppers
+770,1,High-value shoppers
+771,0,Value / light shoppers
+772,0,Value / light shoppers
+773,1,High-value shoppers
+774,0,Value / light shoppers
+775,1,High-value shoppers
+776,0,Value / light shoppers
+777,0,Value / light shoppers
+778,1,High-value shoppers
+779,1,High-value shoppers
+780,0,Value / light shoppers
+781,0,Value / light shoppers
+782,0,Value / light shoppers
+783,1,High-value shoppers
+784,0,Value / light shoppers
+785,0,Value / light shoppers
+786,0,Value / light shoppers
+787,0,Value / light shoppers
+788,1,High-value shoppers
+789,0,Value / light shoppers
+790,0,Value / light shoppers
+791,0,Value / light shoppers
+792,0,Value / light shoppers
+793,0,Value / light shoppers
+794,1,High-value shoppers
+795,1,High-value shoppers
+796,1,High-value shoppers
+797,1,High-value shoppers
+798,1,High-value shoppers
+799,1,High-value shoppers
+800,1,High-value shoppers
+801,0,Value / light shoppers
+802,1,High-value shoppers
+803,1,High-value shoppers
+804,0,Value / light shoppers
+805,1,High-value shoppers
+806,0,Value / light shoppers
+807,1,High-value shoppers
+808,0,Value / light shoppers
+809,0,Value / light shoppers
+810,1,High-value shoppers
+811,1,High-value shoppers
+812,1,High-value shoppers
+813,1,High-value shoppers
+814,0,Value / light shoppers
+815,0,Value / light shoppers
+816,1,High-value shoppers
+817,0,Value / light shoppers
+818,1,High-value shoppers
+819,1,High-value shoppers
+820,0,Value / light shoppers
+821,0,Value / light shoppers
+822,0,Value / light shoppers
+823,1,High-value shoppers
+824,0,Value / light shoppers
+825,0,Value / light shoppers
+826,0,Value / light shoppers
+827,1,High-value shoppers
+828,1,High-value shoppers
+829,0,Value / light shoppers
+830,1,High-value shoppers
+831,1,High-value shoppers
+832,1,High-value shoppers
+833,0,Value / light shoppers
+834,1,High-value shoppers
+835,0,Value / light shoppers
+836,1,High-value shoppers
+837,0,Value / light shoppers
+838,0,Value / light shoppers
+839,0,Value / light shoppers
+840,0,Value / light shoppers
+841,1,High-value shoppers
+842,0,Value / light shoppers
+843,1,High-value shoppers
+844,0,Value / light shoppers
+845,0,Value / light shoppers
+846,0,Value / light shoppers
+847,0,Value / light shoppers
+848,0,Value / light shoppers
+849,1,High-value shoppers
+850,0,Value / light shoppers
+851,0,Value / light shoppers
+852,0,Value / light shoppers
+853,0,Value / light shoppers
+854,1,High-value shoppers
+855,0,Value / light shoppers
+856,0,Value / light shoppers
+857,0,Value / light shoppers
+858,1,High-value shoppers
+859,1,High-value shoppers
+860,0,Value / light shoppers
+861,1,High-value shoppers
+862,1,High-value shoppers
+863,0,Value / light shoppers
+864,1,High-value shoppers
+865,1,High-value shoppers
+866,0,Value / light shoppers
+867,1,High-value shoppers
+868,1,High-value shoppers
+869,1,High-value shoppers
+870,0,Value / light shoppers
+871,0,Value / light shoppers
+872,0,Value / light shoppers
+873,0,Value / light shoppers
+874,0,Value / light shoppers
+875,0,Value / light shoppers
+876,0,Value / light shoppers
+877,1,High-value shoppers
+878,1,High-value shoppers
+879,0,Value / light shoppers
+880,0,Value / light shoppers
+881,1,High-value shoppers
+882,1,High-value shoppers
+883,1,High-value shoppers
+884,1,High-value shoppers
+885,0,Value / light shoppers
+886,0,Value / light shoppers
+887,0,Value / light shoppers
+888,0,Value / light shoppers
+889,0,Value / light shoppers
+890,0,Value / light shoppers
+891,0,Value / light shoppers
+892,0,Value / light shoppers
+893,0,Value / light shoppers
+894,0,Value / light shoppers
+895,0,Value / light shoppers
+896,0,Value / light shoppers
+897,0,Value / light shoppers
+898,0,Value / light shoppers
+899,0,Value / light shoppers
+900,1,High-value shoppers
+901,1,High-value shoppers
+902,1,High-value shoppers
+903,1,High-value shoppers
+904,1,High-value shoppers
+905,1,High-value shoppers
+906,0,Value / light shoppers
+907,0,Value / light shoppers
+908,0,Value / light shoppers
+909,1,High-value shoppers
+910,1,High-value shoppers
+911,1,High-value shoppers
+912,0,Value / light shoppers
+913,0,Value / light shoppers
+914,0,Value / light shoppers
+915,0,Value / light shoppers
+916,0,Value / light shoppers
+917,1,High-value shoppers
+918,1,High-value shoppers
+919,0,Value / light shoppers
+920,0,Value / light shoppers
+921,1,High-value shoppers
+922,0,Value / light shoppers
+923,1,High-value shoppers
+924,0,Value / light shoppers
+925,0,Value / light shoppers
+926,1,High-value shoppers
+927,1,High-value shoppers
+928,0,Value / light shoppers
+929,0,Value / light shoppers
+930,1,High-value shoppers
+931,0,Value / light shoppers
+932,1,High-value shoppers
+933,1,High-value shoppers
+934,0,Value / light shoppers
+935,1,High-value shoppers
+936,1,High-value shoppers
+937,1,High-value shoppers
+938,0,Value / light shoppers
+939,1,High-value shoppers
+940,0,Value / light shoppers
+941,0,Value / light shoppers
+942,0,Value / light shoppers
+943,1,High-value shoppers
+944,0,Value / light shoppers
+945,1,High-value shoppers
+946,1,High-value shoppers
+947,0,Value / light shoppers
+948,1,High-value shoppers
+949,0,Value / light shoppers
+950,1,High-value shoppers
+951,0,Value / light shoppers
+952,1,High-value shoppers
+953,0,Value / light shoppers
+954,0,Value / light shoppers
+955,0,Value / light shoppers
+956,1,High-value shoppers
+957,0,Value / light shoppers
+958,1,High-value shoppers
+959,1,High-value shoppers
+960,1,High-value shoppers
+961,1,High-value shoppers
+962,1,High-value shoppers
+963,1,High-value shoppers
+964,0,Value / light shoppers
+965,0,Value / light shoppers
+966,0,Value / light shoppers
+967,0,Value / light shoppers
+968,1,High-value shoppers
+969,0,Value / light shoppers
+970,0,Value / light shoppers
+971,0,Value / light shoppers
+972,1,High-value shoppers
+973,1,High-value shoppers
+974,1,High-value shoppers
+975,0,Value / light shoppers
+976,0,Value / light shoppers
+977,0,Value / light shoppers
+978,0,Value / light shoppers
+979,1,High-value shoppers
+980,0,Value / light shoppers
+981,0,Value / light shoppers
+982,0,Value / light shoppers
+983,0,Value / light shoppers
+984,0,Value / light shoppers
+985,0,Value / light shoppers
+986,0,Value / light shoppers
+987,1,High-value shoppers
+988,1,High-value shoppers
+989,1,High-value shoppers
+990,1,High-value shoppers
+991,1,High-value shoppers
+992,0,Value / light shoppers
+993,1,High-value shoppers
+994,1,High-value shoppers
+995,1,High-value shoppers
+996,0,Value / light shoppers
+997,0,Value / light shoppers
+998,0,Value / light shoppers
+999,0,Value / light shoppers
+1000,1,High-value shoppers
+1001,1,High-value shoppers
+1002,1,High-value shoppers
+1003,0,Value / light shoppers
+1004,0,Value / light shoppers
+1005,1,High-value shoppers
+1006,0,Value / light shoppers
+1007,0,Value / light shoppers
+1008,1,High-value shoppers
+1009,0,Value / light shoppers
+1010,0,Value / light shoppers
+1011,1,High-value shoppers
+1012,1,High-value shoppers
+1013,1,High-value shoppers
+1014,0,Value / light shoppers
+1015,0,Value / light shoppers
+1016,1,High-value shoppers
+1017,0,Value / light shoppers
+1018,0,Value / light shoppers
+1019,0,Value / light shoppers
+1020,1,High-value shoppers
+1021,1,High-value shoppers
+1022,1,High-value shoppers
+1023,1,High-value shoppers
+1024,0,Value / light shoppers
+1025,1,High-value shoppers
+1026,0,Value / light shoppers
+1027,0,Value / light shoppers
+1028,0,Value / light shoppers
+1029,1,High-value shoppers
+1030,1,High-value shoppers
+1031,0,Value / light shoppers
+1032,1,High-value shoppers
+1033,0,Value / light shoppers
+1034,0,Value / light shoppers
+1035,0,Value / light shoppers
+1036,1,High-value shoppers
+1037,0,Value / light shoppers
+1038,0,Value / light shoppers
+1039,1,High-value shoppers
+1040,1,High-value shoppers
+1041,0,Value / light shoppers
+1042,1,High-value shoppers
+1043,1,High-value shoppers
+1044,1,High-value shoppers
+1045,1,High-value shoppers
+1046,0,Value / light shoppers
+1047,1,High-value shoppers
+1048,0,Value / light shoppers
+1049,0,Value / light shoppers
+1050,0,Value / light shoppers
+1051,0,Value / light shoppers
+1052,0,Value / light shoppers
+1053,1,High-value shoppers
+1054,1,High-value shoppers
+1055,0,Value / light shoppers
+1056,1,High-value shoppers
+1057,1,High-value shoppers
+1058,1,High-value shoppers
+1059,0,Value / light shoppers
+1060,0,Value / light shoppers
+1061,0,Value / light shoppers
+1062,0,Value / light shoppers
+1063,0,Value / light shoppers
+1064,0,Value / light shoppers
+1065,0,Value / light shoppers
+1066,0,Value / light shoppers
+1067,1,High-value shoppers
+1068,1,High-value shoppers
+1069,0,Value / light shoppers
+1070,0,Value / light shoppers
+1071,1,High-value shoppers
+1072,0,Value / light shoppers
+1073,0,Value / light shoppers
+1074,0,Value / light shoppers
+1075,0,Value / light shoppers
+1076,1,High-value shoppers
+1077,1,High-value shoppers
+1078,0,Value / light shoppers
+1079,0,Value / light shoppers
+1080,0,Value / light shoppers
+1081,1,High-value shoppers
+1082,1,High-value shoppers
+1083,0,Value / light shoppers
+1084,1,High-value shoppers
+1085,1,High-value shoppers
+1086,1,High-value shoppers
+1087,1,High-value shoppers
+1088,1,High-value shoppers
+1089,1,High-value shoppers
+1090,1,High-value shoppers
+1091,1,High-value shoppers
+1092,0,Value / light shoppers
+1093,1,High-value shoppers
+1094,0,Value / light shoppers
+1095,0,Value / light shoppers
+1096,0,Value / light shoppers
+1097,0,Value / light shoppers
+1098,0,Value / light shoppers
+1099,0,Value / light shoppers
+1100,1,High-value shoppers
+1101,0,Value / light shoppers
+1102,0,Value / light shoppers
+1103,0,Value / light shoppers
+1104,0,Value / light shoppers
+1105,0,Value / light shoppers
+1106,1,High-value shoppers
+1107,1,High-value shoppers
+1108,0,Value / light shoppers
+1109,0,Value / light shoppers
+1110,0,Value / light shoppers
+1111,0,Value / light shoppers
+1112,0,Value / light shoppers
+1113,1,High-value shoppers
+1114,0,Value / light shoppers
+1115,1,High-value shoppers
+1116,0,Value / light shoppers
+1117,0,Value / light shoppers
+1118,0,Value / light shoppers
+1119,0,Value / light shoppers
+1120,0,Value / light shoppers
+1121,1,High-value shoppers
+1122,0,Value / light shoppers
+1123,1,High-value shoppers
+1124,1,High-value shoppers
+1125,0,Value / light shoppers
+1126,0,Value / light shoppers
+1127,0,Value / light shoppers
+1128,0,Value / light shoppers
+1129,0,Value / light shoppers
+1130,0,Value / light shoppers
+1131,0,Value / light shoppers
+1132,0,Value / light shoppers
+1133,1,High-value shoppers
+1134,1,High-value shoppers
+1135,0,Value / light shoppers
+1136,0,Value / light shoppers
+1137,1,High-value shoppers
+1138,0,Value / light shoppers
+1139,0,Value / light shoppers
+1140,1,High-value shoppers
+1141,0,Value / light shoppers
+1142,1,High-value shoppers
+1143,0,Value / light shoppers
+1144,0,Value / light shoppers
+1145,0,Value / light shoppers
+1146,0,Value / light shoppers
+1147,1,High-value shoppers
+1148,1,High-value shoppers
+1149,0,Value / light shoppers
+1150,0,Value / light shoppers
+1151,0,Value / light shoppers
+1152,0,Value / light shoppers
+1153,0,Value / light shoppers
+1154,1,High-value shoppers
+1155,1,High-value shoppers
+1156,0,Value / light shoppers
+1157,1,High-value shoppers
+1158,1,High-value shoppers
+1159,1,High-value shoppers
+1160,1,High-value shoppers
+1161,1,High-value shoppers
+1162,0,Value / light shoppers
+1163,0,Value / light shoppers
+1164,0,Value / light shoppers
+1165,0,Value / light shoppers
+1166,0,Value / light shoppers
+1167,1,High-value shoppers
+1168,1,High-value shoppers
+1169,0,Value / light shoppers
+1170,0,Value / light shoppers
+1171,0,Value / light shoppers
+1172,0,Value / light shoppers
+1173,0,Value / light shoppers
+1174,0,Value / light shoppers
+1175,0,Value / light shoppers
+1176,1,High-value shoppers
+1177,1,High-value shoppers
+1178,0,Value / light shoppers
+1179,0,Value / light shoppers
+1180,1,High-value shoppers
+1181,1,High-value shoppers
+1182,0,Value / light shoppers
+1183,1,High-value shoppers
+1184,1,High-value shoppers
+1185,0,Value / light shoppers
+1186,0,Value / light shoppers
+1187,0,Value / light shoppers
+1188,1,High-value shoppers
+1189,0,Value / light shoppers
+1190,0,Value / light shoppers
+1191,0,Value / light shoppers
+1192,1,High-value shoppers
+1193,0,Value / light shoppers
+1194,0,Value / light shoppers
+1195,0,Value / light shoppers
+1196,0,Value / light shoppers
+1197,1,High-value shoppers
+1198,1,High-value shoppers
+1199,0,Value / light shoppers
+1200,0,Value / light shoppers
+1201,1,High-value shoppers
+1202,1,High-value shoppers
+1203,0,Value / light shoppers
+1204,0,Value / light shoppers
+1205,0,Value / light shoppers
+1206,0,Value / light shoppers
+1207,1,High-value shoppers
+1208,1,High-value shoppers
+1209,1,High-value shoppers
+1210,1,High-value shoppers
+1211,0,Value / light shoppers
+1212,0,Value / light shoppers
+1213,1,High-value shoppers
+1214,1,High-value shoppers
+1215,0,Value / light shoppers
+1216,1,High-value shoppers
+1217,1,High-value shoppers
+1218,1,High-value shoppers
+1219,1,High-value shoppers
+1220,0,Value / light shoppers
+1221,0,Value / light shoppers
+1222,0,Value / light shoppers
+1223,0,Value / light shoppers
+1224,0,Value / light shoppers
+1225,0,Value / light shoppers
+1226,1,High-value shoppers
+1227,1,High-value shoppers
+1228,1,High-value shoppers
+1229,0,Value / light shoppers
+1230,0,Value / light shoppers
+1231,0,Value / light shoppers
+1232,0,Value / light shoppers
+1233,1,High-value shoppers
+1234,1,High-value shoppers
+1235,1,High-value shoppers
+1236,1,High-value shoppers
+1237,0,Value / light shoppers
+1238,0,Value / light shoppers
+1239,1,High-value shoppers
+1240,0,Value / light shoppers
+1241,0,Value / light shoppers
+1242,1,High-value shoppers
+1243,1,High-value shoppers
+1244,0,Value / light shoppers
+1245,1,High-value shoppers
+1246,0,Value / light shoppers
+1247,0,Value / light shoppers
+1248,1,High-value shoppers
+1249,0,Value / light shoppers
+1250,0,Value / light shoppers
+1251,0,Value / light shoppers
+1252,0,Value / light shoppers
+1253,0,Value / light shoppers
+1254,0,Value / light shoppers
+1255,0,Value / light shoppers
+1256,1,High-value shoppers
+1257,1,High-value shoppers
+1258,0,Value / light shoppers
+1259,1,High-value shoppers
+1260,1,High-value shoppers
+1261,1,High-value shoppers
+1262,1,High-value shoppers
+1263,0,Value / light shoppers
+1264,1,High-value shoppers
+1265,1,High-value shoppers
+1266,1,High-value shoppers
+1267,0,Value / light shoppers
+1268,1,High-value shoppers
+1269,1,High-value shoppers
+1270,1,High-value shoppers
+1271,0,Value / light shoppers
+1272,0,Value / light shoppers
+1273,1,High-value shoppers
+1274,1,High-value shoppers
+1275,0,Value / light shoppers
+1276,0,Value / light shoppers
+1277,1,High-value shoppers
+1278,1,High-value shoppers
+1279,1,High-value shoppers
+1280,0,Value / light shoppers
+1281,0,Value / light shoppers
+1282,0,Value / light shoppers
+1283,0,Value / light shoppers
+1284,0,Value / light shoppers
+1285,0,Value / light shoppers
+1286,1,High-value shoppers
+1287,1,High-value shoppers
+1288,0,Value / light shoppers
+1289,0,Value / light shoppers
+1290,0,Value / light shoppers
+1291,0,Value / light shoppers
+1292,1,High-value shoppers
+1293,1,High-value shoppers
+1294,1,High-value shoppers
+1295,1,High-value shoppers
+1296,0,Value / light shoppers
+1297,1,High-value shoppers
+1298,1,High-value shoppers
+1299,0,Value / light shoppers
+1300,0,Value / light shoppers
+1301,0,Value / light shoppers
+1302,1,High-value shoppers
+1303,0,Value / light shoppers
+1304,1,High-value shoppers
+1305,1,High-value shoppers
+1306,1,High-value shoppers
+1307,0,Value / light shoppers
+1308,1,High-value shoppers
+1309,1,High-value shoppers
+1310,0,Value / light shoppers
+1311,0,Value / light shoppers
+1312,0,Value / light shoppers
+1313,1,High-value shoppers
+1314,1,High-value shoppers
+1315,1,High-value shoppers
+1316,1,High-value shoppers
+1317,1,High-value shoppers
+1318,1,High-value shoppers
+1319,0,Value / light shoppers
+1320,1,High-value shoppers
+1321,1,High-value shoppers
+1322,1,High-value shoppers
+1323,1,High-value shoppers
+1324,1,High-value shoppers
+1325,0,Value / light shoppers
+1326,0,Value / light shoppers
+1327,0,Value / light shoppers
+1328,0,Value / light shoppers
+1329,0,Value / light shoppers
+1330,0,Value / light shoppers
+1331,1,High-value shoppers
+1332,1,High-value shoppers
+1333,1,High-value shoppers
+1334,1,High-value shoppers
+1335,1,High-value shoppers
+1336,0,Value / light shoppers
+1337,1,High-value shoppers
+1338,1,High-value shoppers
+1339,1,High-value shoppers
+1340,1,High-value shoppers
+1341,1,High-value shoppers
+1342,1,High-value shoppers
+1343,0,Value / light shoppers
+1344,1,High-value shoppers
+1345,0,Value / light shoppers
+1346,0,Value / light shoppers
+1347,0,Value / light shoppers
+1348,1,High-value shoppers
+1349,1,High-value shoppers
+1350,1,High-value shoppers
+1351,1,High-value shoppers
+1352,0,Value / light shoppers
+1353,1,High-value shoppers
+1354,0,Value / light shoppers
+1355,1,High-value shoppers
+1356,1,High-value shoppers
+1357,0,Value / light shoppers
+1358,0,Value / light shoppers
+1359,1,High-value shoppers
+1360,0,Value / light shoppers
+1361,0,Value / light shoppers
+1362,1,High-value shoppers
+1363,1,High-value shoppers
+1364,0,Value / light shoppers
+1365,1,High-value shoppers
+1366,0,Value / light shoppers
+1367,1,High-value shoppers
+1368,1,High-value shoppers
+1369,1,High-value shoppers
+1370,0,Value / light shoppers
+1371,1,High-value shoppers
+1372,0,Value / light shoppers
+1373,0,Value / light shoppers
+1374,1,High-value shoppers
+1375,1,High-value shoppers
+1376,1,High-value shoppers
+1377,0,Value / light shoppers
+1378,1,High-value shoppers
+1379,1,High-value shoppers
+1380,0,Value / light shoppers
+1381,0,Value / light shoppers
+1382,0,Value / light shoppers
+1383,1,High-value shoppers
+1384,1,High-value shoppers
+1385,1,High-value shoppers
+1386,0,Value / light shoppers
+1387,0,Value / light shoppers
+1388,1,High-value shoppers
+1389,1,High-value shoppers
+1390,0,Value / light shoppers
+1391,1,High-value shoppers
+1392,1,High-value shoppers
+1393,0,Value / light shoppers
+1394,1,High-value shoppers
+1395,1,High-value shoppers
+1396,0,Value / light shoppers
+1397,1,High-value shoppers
+1398,0,Value / light shoppers
+1399,1,High-value shoppers
+1400,0,Value / light shoppers
+1401,0,Value / light shoppers
+1402,1,High-value shoppers
+1403,1,High-value shoppers
+1404,0,Value / light shoppers
+1405,1,High-value shoppers
+1406,1,High-value shoppers
+1407,1,High-value shoppers
+1408,1,High-value shoppers
+1409,0,Value / light shoppers
+1410,0,Value / light shoppers
+1411,0,Value / light shoppers
+1412,1,High-value shoppers
+1413,1,High-value shoppers
+1414,1,High-value shoppers
+1415,0,Value / light shoppers
+1416,1,High-value shoppers
+1417,1,High-value shoppers
+1418,1,High-value shoppers
+1419,0,Value / light shoppers
+1420,0,Value / light shoppers
+1421,1,High-value shoppers
+1422,0,Value / light shoppers
+1423,0,Value / light shoppers
+1424,1,High-value shoppers
+1425,1,High-value shoppers
+1426,0,Value / light shoppers
+1427,0,Value / light shoppers
+1428,1,High-value shoppers
+1429,1,High-value shoppers
+1430,1,High-value shoppers
+1431,0,Value / light shoppers
+1432,1,High-value shoppers
+1433,0,Value / light shoppers
+1434,1,High-value shoppers
+1435,1,High-value shoppers
+1436,1,High-value shoppers
+1437,1,High-value shoppers
+1438,1,High-value shoppers
+1439,0,Value / light shoppers
+1440,0,Value / light shoppers
+1441,0,Value / light shoppers
+1442,0,Value / light shoppers
+1443,1,High-value shoppers
+1444,1,High-value shoppers
+1445,1,High-value shoppers
+1446,0,Value / light shoppers
+1447,1,High-value shoppers
+1448,1,High-value shoppers
+1449,1,High-value shoppers
+1450,1,High-value shoppers
+1451,1,High-value shoppers
+1452,1,High-value shoppers
+1453,0,Value / light shoppers
+1454,0,Value / light shoppers
+1455,1,High-value shoppers
+1456,1,High-value shoppers
+1457,0,Value / light shoppers
+1458,1,High-value shoppers
+1459,0,Value / light shoppers
+1460,0,Value / light shoppers
+1461,0,Value / light shoppers
+1462,0,Value / light shoppers
+1463,0,Value / light shoppers
+1464,0,Value / light shoppers
+1465,0,Value / light shoppers
+1466,0,Value / light shoppers
+1467,0,Value / light shoppers
+1468,1,High-value shoppers
+1469,0,Value / light shoppers
+1470,0,Value / light shoppers
+1471,0,Value / light shoppers
+1472,1,High-value shoppers
+1473,1,High-value shoppers
+1474,1,High-value shoppers
+1475,0,Value / light shoppers
+1476,1,High-value shoppers
+1477,1,High-value shoppers
+1478,0,Value / light shoppers
+1479,0,Value / light shoppers
+1480,1,High-value shoppers
+1481,0,Value / light shoppers
+1482,0,Value / light shoppers
+1483,0,Value / light shoppers
+1484,0,Value / light shoppers
+1485,0,Value / light shoppers
+1486,1,High-value shoppers
+1487,1,High-value shoppers
+1488,1,High-value shoppers
+1489,1,High-value shoppers
+1490,1,High-value shoppers
+1491,0,Value / light shoppers
+1492,1,High-value shoppers
+1493,1,High-value shoppers
+1494,1,High-value shoppers
+1495,0,Value / light shoppers
+1496,0,Value / light shoppers
+1497,0,Value / light shoppers
+1498,0,Value / light shoppers
+1499,0,Value / light shoppers
+1500,0,Value / light shoppers
+1501,1,High-value shoppers
+1502,1,High-value shoppers
+1503,0,Value / light shoppers
+1504,1,High-value shoppers
+1505,1,High-value shoppers
+1506,1,High-value shoppers
+1507,1,High-value shoppers
+1508,1,High-value shoppers
+1509,0,Value / light shoppers
+1510,1,High-value shoppers
+1511,0,Value / light shoppers
+1512,0,Value / light shoppers
+1513,1,High-value shoppers
+1514,1,High-value shoppers
+1515,1,High-value shoppers
+1516,0,Value / light shoppers
+1517,1,High-value shoppers
+1518,0,Value / light shoppers
+1519,0,Value / light shoppers
+1520,0,Value / light shoppers
+1521,1,High-value shoppers
+1522,0,Value / light shoppers
+1523,1,High-value shoppers
+1524,1,High-value shoppers
+1525,1,High-value shoppers
+1526,0,Value / light shoppers
+1527,0,Value / light shoppers
+1528,1,High-value shoppers
+1529,0,Value / light shoppers
+1530,1,High-value shoppers
+1531,1,High-value shoppers
+1532,0,Value / light shoppers
+1533,0,Value / light shoppers
+1534,1,High-value shoppers
+1535,0,Value / light shoppers
+1536,0,Value / light shoppers
+1537,0,Value / light shoppers
+1538,0,Value / light shoppers
+1539,1,High-value shoppers
+1540,1,High-value shoppers
+1541,0,Value / light shoppers
+1542,0,Value / light shoppers
+1543,1,High-value shoppers
+1544,0,Value / light shoppers
+1545,0,Value / light shoppers
+1546,1,High-value shoppers
+1547,0,Value / light shoppers
+1548,0,Value / light shoppers
+1549,0,Value / light shoppers
+1550,1,High-value shoppers
+1551,1,High-value shoppers
+1552,1,High-value shoppers
+1553,0,Value / light shoppers
+1554,1,High-value shoppers
+1555,0,Value / light shoppers
+1556,0,Value / light shoppers
+1557,1,High-value shoppers
+1558,1,High-value shoppers
+1559,0,Value / light shoppers
+1560,1,High-value shoppers
+1561,1,High-value shoppers
+1562,1,High-value shoppers
+1563,1,High-value shoppers
+1564,1,High-value shoppers
+1565,1,High-value shoppers
+1566,0,Value / light shoppers
+1567,0,Value / light shoppers
+1568,1,High-value shoppers
+1569,1,High-value shoppers
+1570,1,High-value shoppers
+1571,1,High-value shoppers
+1572,1,High-value shoppers
+1573,0,Value / light shoppers
+1574,1,High-value shoppers
+1575,1,High-value shoppers
+1576,1,High-value shoppers
+1577,1,High-value shoppers
+1578,0,Value / light shoppers
+1579,0,Value / light shoppers
+1580,0,Value / light shoppers
+1581,0,Value / light shoppers
+1582,0,Value / light shoppers
+1583,1,High-value shoppers
+1584,0,Value / light shoppers
+1585,0,Value / light shoppers
+1586,1,High-value shoppers
+1587,0,Value / light shoppers
+1588,0,Value / light shoppers
+1589,0,Value / light shoppers
+1590,0,Value / light shoppers
+1591,0,Value / light shoppers
+1592,0,Value / light shoppers
+1593,0,Value / light shoppers
+1594,1,High-value shoppers
+1595,1,High-value shoppers
+1596,0,Value / light shoppers
+1597,0,Value / light shoppers
+1598,0,Value / light shoppers
+1599,0,Value / light shoppers
+1600,1,High-value shoppers
+1601,0,Value / light shoppers
+1602,0,Value / light shoppers
+1603,1,High-value shoppers
+1604,1,High-value shoppers
+1605,1,High-value shoppers
+1606,1,High-value shoppers
+1607,0,Value / light shoppers
+1608,0,Value / light shoppers
+1609,0,Value / light shoppers
+1610,1,High-value shoppers
+1611,0,Value / light shoppers
+1612,0,Value / light shoppers
+1613,0,Value / light shoppers
+1614,1,High-value shoppers
+1615,1,High-value shoppers
+1616,1,High-value shoppers
+1617,0,Value / light shoppers
+1618,1,High-value shoppers
+1619,1,High-value shoppers
+1620,0,Value / light shoppers
+1621,0,Value / light shoppers
+1622,0,Value / light shoppers
+1623,0,Value / light shoppers
+1624,1,High-value shoppers
+1625,0,Value / light shoppers
+1626,0,Value / light shoppers
+1627,1,High-value shoppers
+1628,0,Value / light shoppers
+1629,0,Value / light shoppers
+1630,1,High-value shoppers
+1631,1,High-value shoppers
+1632,0,Value / light shoppers
+1633,1,High-value shoppers
+1634,1,High-value shoppers
+1635,1,High-value shoppers
+1636,0,Value / light shoppers
+1637,0,Value / light shoppers
+1638,1,High-value shoppers
+1639,1,High-value shoppers
+1640,1,High-value shoppers
+1641,0,Value / light shoppers
+1642,1,High-value shoppers
+1643,1,High-value shoppers
+1644,0,Value / light shoppers
+1645,1,High-value shoppers
+1646,1,High-value shoppers
+1647,0,Value / light shoppers
+1648,0,Value / light shoppers
+1649,1,High-value shoppers
+1650,1,High-value shoppers
+1651,1,High-value shoppers
+1652,1,High-value shoppers
+1653,1,High-value shoppers
+1654,1,High-value shoppers
+1655,1,High-value shoppers
+1656,0,Value / light shoppers
+1657,1,High-value shoppers
+1658,1,High-value shoppers
+1659,0,Value / light shoppers
+1660,1,High-value shoppers
+1661,1,High-value shoppers
+1662,0,Value / light shoppers
+1663,0,Value / light shoppers
+1664,0,Value / light shoppers
+1665,0,Value / light shoppers
+1666,0,Value / light shoppers
+1667,0,Value / light shoppers
+1668,0,Value / light shoppers
+1669,1,High-value shoppers
+1670,0,Value / light shoppers
+1671,0,Value / light shoppers
+1672,1,High-value shoppers
+1673,0,Value / light shoppers
+1674,0,Value / light shoppers
+1675,0,Value / light shoppers
+1676,0,Value / light shoppers
+1677,0,Value / light shoppers
+1678,1,High-value shoppers
+1679,1,High-value shoppers
+1680,0,Value / light shoppers
+1681,0,Value / light shoppers
+1682,0,Value / light shoppers
+1683,1,High-value shoppers
+1684,1,High-value shoppers
+1685,1,High-value shoppers
+1686,1,High-value shoppers
+1687,1,High-value shoppers
+1688,0,Value / light shoppers
+1689,1,High-value shoppers
+1690,1,High-value shoppers
+1691,0,Value / light shoppers
+1692,1,High-value shoppers
+1693,0,Value / light shoppers
+1694,0,Value / light shoppers
+1695,0,Value / light shoppers
+1696,0,Value / light shoppers
+1697,0,Value / light shoppers
+1698,1,High-value shoppers
+1699,1,High-value shoppers
+1700,0,Value / light shoppers
+1701,0,Value / light shoppers
+1702,0,Value / light shoppers
+1703,0,Value / light shoppers
+1704,0,Value / light shoppers
+1705,0,Value / light shoppers
+1706,0,Value / light shoppers
+1707,0,Value / light shoppers
+1708,0,Value / light shoppers
+1709,0,Value / light shoppers
+1710,0,Value / light shoppers
+1711,1,High-value shoppers
+1712,0,Value / light shoppers
+1713,0,Value / light shoppers
+1714,1,High-value shoppers
+1715,0,Value / light shoppers
+1716,1,High-value shoppers
+1717,1,High-value shoppers
+1718,1,High-value shoppers
+1719,0,Value / light shoppers
+1720,0,Value / light shoppers
+1721,0,Value / light shoppers
+1722,0,Value / light shoppers
+1723,0,Value / light shoppers
+1724,0,Value / light shoppers
+1725,1,High-value shoppers
+1726,0,Value / light shoppers
+1727,0,Value / light shoppers
+1728,0,Value / light shoppers
+1729,0,Value / light shoppers
+1730,0,Value / light shoppers
+1731,0,Value / light shoppers
+1732,1,High-value shoppers
+1733,0,Value / light shoppers
+1734,1,High-value shoppers
+1735,1,High-value shoppers
+1736,0,Value / light shoppers
+1737,1,High-value shoppers
+1738,0,Value / light shoppers
+1739,1,High-value shoppers
+1740,1,High-value shoppers
+1741,0,Value / light shoppers
+1742,1,High-value shoppers
+1743,0,Value / light shoppers
+1744,0,Value / light shoppers
+1745,0,Value / light shoppers
+1746,0,Value / light shoppers
+1747,0,Value / light shoppers
+1748,1,High-value shoppers
+1749,0,Value / light shoppers
+1750,0,Value / light shoppers
+1751,1,High-value shoppers
+1752,0,Value / light shoppers
+1753,0,Value / light shoppers
+1754,0,Value / light shoppers
+1755,0,Value / light shoppers
+1756,1,High-value shoppers
+1757,1,High-value shoppers
+1758,1,High-value shoppers
+1759,1,High-value shoppers
+1760,0,Value / light shoppers
+1761,0,Value / light shoppers
+1762,0,Value / light shoppers
+1763,0,Value / light shoppers
+1764,1,High-value shoppers
+1765,1,High-value shoppers
+1766,1,High-value shoppers
+1767,1,High-value shoppers
+1768,1,High-value shoppers
+1769,1,High-value shoppers
+1770,1,High-value shoppers
+1771,1,High-value shoppers
+1772,1,High-value shoppers
+1773,1,High-value shoppers
+1774,1,High-value shoppers
+1775,0,Value / light shoppers
+1776,1,High-value shoppers
+1777,0,Value / light shoppers
+1778,0,Value / light shoppers
+1779,0,Value / light shoppers
+1780,0,Value / light shoppers
+1781,0,Value / light shoppers
+1782,1,High-value shoppers
+1783,0,Value / light shoppers
+1784,1,High-value shoppers
+1785,0,Value / light shoppers
+1786,0,Value / light shoppers
+1787,1,High-value shoppers
+1788,1,High-value shoppers
+1789,1,High-value shoppers
+1790,0,Value / light shoppers
+1791,1,High-value shoppers
+1792,0,Value / light shoppers
+1793,0,Value / light shoppers
+1794,1,High-value shoppers
+1795,0,Value / light shoppers
+1796,0,Value / light shoppers
+1797,0,Value / light shoppers
+1798,1,High-value shoppers
+1799,0,Value / light shoppers
+1800,1,High-value shoppers
+1801,0,Value / light shoppers
+1802,0,Value / light shoppers
+1803,0,Value / light shoppers
+1804,0,Value / light shoppers
+1805,0,Value / light shoppers
+1806,0,Value / light shoppers
+1807,0,Value / light shoppers
+1808,1,High-value shoppers
+1809,0,Value / light shoppers
+1810,1,High-value shoppers
+1811,1,High-value shoppers
+1812,1,High-value shoppers
+1813,1,High-value shoppers
+1814,0,Value / light shoppers
+1815,0,Value / light shoppers
+1816,1,High-value shoppers
+1817,0,Value / light shoppers
+1818,0,Value / light shoppers
+1819,1,High-value shoppers
+1820,0,Value / light shoppers
+1821,0,Value / light shoppers
+1822,0,Value / light shoppers
+1823,0,Value / light shoppers
+1824,0,Value / light shoppers
+1825,0,Value / light shoppers
+1826,1,High-value shoppers
+1827,1,High-value shoppers
+1828,0,Value / light shoppers
+1829,1,High-value shoppers
+1830,0,Value / light shoppers
+1831,0,Value / light shoppers
+1832,0,Value / light shoppers
+1833,1,High-value shoppers
+1834,1,High-value shoppers
+1835,0,Value / light shoppers
+1836,0,Value / light shoppers
+1837,0,Value / light shoppers
+1838,1,High-value shoppers
+1839,1,High-value shoppers
+1840,0,Value / light shoppers
+1841,1,High-value shoppers
+1842,1,High-value shoppers
+1843,1,High-value shoppers
+1844,0,Value / light shoppers
+1845,1,High-value shoppers
+1846,1,High-value shoppers
+1847,1,High-value shoppers
+1848,0,Value / light shoppers
+1849,0,Value / light shoppers
+1850,0,Value / light shoppers
+1851,0,Value / light shoppers
+1852,1,High-value shoppers
+1853,0,Value / light shoppers
+1854,0,Value / light shoppers
+1855,1,High-value shoppers
+1856,0,Value / light shoppers
+1857,0,Value / light shoppers
+1858,0,Value / light shoppers
+1859,1,High-value shoppers
+1860,0,Value / light shoppers
+1861,0,Value / light shoppers
+1862,0,Value / light shoppers
+1863,1,High-value shoppers
+1864,1,High-value shoppers
+1865,0,Value / light shoppers
+1866,0,Value / light shoppers
+1867,1,High-value shoppers
+1868,0,Value / light shoppers
+1869,0,Value / light shoppers
+1870,0,Value / light shoppers
+1871,0,Value / light shoppers
+1872,1,High-value shoppers
+1873,0,Value / light shoppers
+1874,1,High-value shoppers
+1875,0,Value / light shoppers
+1876,0,Value / light shoppers
+1877,0,Value / light shoppers
+1878,0,Value / light shoppers
+1879,0,Value / light shoppers
+1880,0,Value / light shoppers
+1881,1,High-value shoppers
+1882,0,Value / light shoppers
+1883,0,Value / light shoppers
+1884,1,High-value shoppers
+1885,1,High-value shoppers
+1886,1,High-value shoppers
+1887,1,High-value shoppers
+1888,1,High-value shoppers
+1889,1,High-value shoppers
+1890,1,High-value shoppers
+1891,0,Value / light shoppers
+1892,0,Value / light shoppers
+1893,1,High-value shoppers
+1894,0,Value / light shoppers
+1895,0,Value / light shoppers
+1896,0,Value / light shoppers
+1897,0,Value / light shoppers
+1898,0,Value / light shoppers
+1899,1,High-value shoppers
+1900,1,High-value shoppers
+1901,0,Value / light shoppers
+1902,0,Value / light shoppers
+1903,0,Value / light shoppers
+1904,0,Value / light shoppers
+1905,1,High-value shoppers
+1906,1,High-value shoppers
+1907,1,High-value shoppers
+1908,1,High-value shoppers
+1909,0,Value / light shoppers
+1910,0,Value / light shoppers
+1911,0,Value / light shoppers
+1912,1,High-value shoppers
+1913,1,High-value shoppers
+1914,0,Value / light shoppers
+1915,1,High-value shoppers
+1916,1,High-value shoppers
+1917,0,Value / light shoppers
+1918,1,High-value shoppers
+1919,1,High-value shoppers
+1920,1,High-value shoppers
+1921,1,High-value shoppers
+1922,1,High-value shoppers
+1923,1,High-value shoppers
+1924,0,Value / light shoppers
+1925,0,Value / light shoppers
+1926,0,Value / light shoppers
+1927,0,Value / light shoppers
+1928,0,Value / light shoppers
+1929,1,High-value shoppers
+1930,1,High-value shoppers
+1931,1,High-value shoppers
+1932,0,Value / light shoppers
+1933,0,Value / light shoppers
+1934,1,High-value shoppers
+1935,0,Value / light shoppers
+1936,1,High-value shoppers
+1937,1,High-value shoppers
+1938,0,Value / light shoppers
+1939,0,Value / light shoppers
+1940,1,High-value shoppers
+1941,0,Value / light shoppers
+1942,0,Value / light shoppers
+1943,1,High-value shoppers
+1944,1,High-value shoppers
+1945,0,Value / light shoppers
+1946,0,Value / light shoppers
+1947,0,Value / light shoppers
+1948,0,Value / light shoppers
+1949,0,Value / light shoppers
+1950,0,Value / light shoppers
+1951,0,Value / light shoppers
+1952,0,Value / light shoppers
+1953,0,Value / light shoppers
+1954,0,Value / light shoppers
+1955,0,Value / light shoppers
+1956,0,Value / light shoppers
+1957,1,High-value shoppers
+1958,1,High-value shoppers
+1959,0,Value / light shoppers
+1960,0,Value / light shoppers
+1961,1,High-value shoppers
+1962,1,High-value shoppers
+1963,1,High-value shoppers
+1964,1,High-value shoppers
+1965,0,Value / light shoppers
+1966,1,High-value shoppers
+1967,1,High-value shoppers
+1968,0,Value / light shoppers
+1969,1,High-value shoppers
+1970,0,Value / light shoppers
+1971,0,Value / light shoppers
+1972,1,High-value shoppers
+1973,1,High-value shoppers
+1974,1,High-value shoppers
+1975,1,High-value shoppers
+1976,1,High-value shoppers
+1977,1,High-value shoppers
+1978,0,Value / light shoppers
+1979,1,High-value shoppers
+1980,0,Value / light shoppers
+1981,1,High-value shoppers
+1982,0,Value / light shoppers
+1983,0,Value / light shoppers
+1984,0,Value / light shoppers
+1985,0,Value / light shoppers
+1986,0,Value / light shoppers
+1987,0,Value / light shoppers
+1988,0,Value / light shoppers
+1989,0,Value / light shoppers
+1990,1,High-value shoppers
+1991,1,High-value shoppers
+1992,1,High-value shoppers
+1993,1,High-value shoppers
+1994,1,High-value shoppers
+1995,0,Value / light shoppers
+1996,1,High-value shoppers
+1997,1,High-value shoppers
+1998,0,Value / light shoppers
+1999,0,Value / light shoppers
+2000,1,High-value shoppers
+2001,1,High-value shoppers
+2002,0,Value / light shoppers
+2003,0,Value / light shoppers
+2004,1,High-value shoppers
+2005,1,High-value shoppers
+2006,0,Value / light shoppers
+2007,0,Value / light shoppers
+2008,0,Value / light shoppers
+2009,0,Value / light shoppers
+2010,1,High-value shoppers
+2011,1,High-value shoppers
+2012,0,Value / light shoppers
+2013,0,Value / light shoppers
+2014,0,Value / light shoppers
+2015,0,Value / light shoppers
+2016,1,High-value shoppers
+2017,0,Value / light shoppers
+2018,1,High-value shoppers
+2019,0,Value / light shoppers
+2020,1,High-value shoppers
+2021,0,Value / light shoppers
+2022,0,Value / light shoppers
+2023,1,High-value shoppers
+2024,1,High-value shoppers
+2025,1,High-value shoppers
+2026,0,Value / light shoppers
+2027,0,Value / light shoppers
+2028,0,Value / light shoppers
+2029,0,Value / light shoppers
+2030,1,High-value shoppers
+2031,0,Value / light shoppers
+2032,0,Value / light shoppers
+2033,1,High-value shoppers
+2034,1,High-value shoppers
+2035,1,High-value shoppers
+2036,1,High-value shoppers
+2037,0,Value / light shoppers
+2038,0,Value / light shoppers
+2039,1,High-value shoppers
+2040,0,Value / light shoppers
+2041,0,Value / light shoppers
+2042,1,High-value shoppers
+2043,0,Value / light shoppers
+2044,1,High-value shoppers
+2045,1,High-value shoppers
+2046,0,Value / light shoppers
+2047,0,Value / light shoppers
+2048,1,High-value shoppers
+2049,1,High-value shoppers
+2050,0,Value / light shoppers
+2051,0,Value / light shoppers
+2052,0,Value / light shoppers
+2053,1,High-value shoppers
+2054,1,High-value shoppers
+2055,1,High-value shoppers
+2056,1,High-value shoppers
+2057,0,Value / light shoppers
+2058,0,Value / light shoppers
+2059,1,High-value shoppers
+2060,1,High-value shoppers
+2061,0,Value / light shoppers
+2062,1,High-value shoppers
+2063,0,Value / light shoppers
+2064,0,Value / light shoppers
+2065,1,High-value shoppers
+2066,1,High-value shoppers
+2067,0,Value / light shoppers
+2068,1,High-value shoppers
+2069,0,Value / light shoppers
+2070,1,High-value shoppers
+2071,0,Value / light shoppers
+2072,0,Value / light shoppers
+2073,1,High-value shoppers
+2074,1,High-value shoppers
+2075,1,High-value shoppers
+2076,1,High-value shoppers
+2077,1,High-value shoppers
+2078,1,High-value shoppers
+2079,1,High-value shoppers
+2080,0,Value / light shoppers
+2081,0,Value / light shoppers
+2082,0,Value / light shoppers
+2083,0,Value / light shoppers
+2084,0,Value / light shoppers
+2085,0,Value / light shoppers
+2086,0,Value / light shoppers
+2087,1,High-value shoppers
+2088,0,Value / light shoppers
+2089,0,Value / light shoppers
+2090,1,High-value shoppers
+2091,1,High-value shoppers
+2092,1,High-value shoppers
+2093,0,Value / light shoppers
+2094,0,Value / light shoppers
+2095,1,High-value shoppers
+2096,1,High-value shoppers
+2097,0,Value / light shoppers
+2098,1,High-value shoppers
+2099,0,Value / light shoppers
+2100,0,Value / light shoppers
+2101,0,Value / light shoppers
+2102,1,High-value shoppers
+2103,1,High-value shoppers
+2104,1,High-value shoppers
+2105,1,High-value shoppers
+2106,1,High-value shoppers
+2107,1,High-value shoppers
+2108,1,High-value shoppers
+2109,1,High-value shoppers
+2110,0,Value / light shoppers
+2111,1,High-value shoppers
+2112,0,Value / light shoppers
+2113,0,Value / light shoppers
+2114,0,Value / light shoppers
+2115,0,Value / light shoppers
+2116,0,Value / light shoppers
+2117,0,Value / light shoppers
+2118,1,High-value shoppers
+2119,0,Value / light shoppers
+2120,0,Value / light shoppers
+2121,0,Value / light shoppers
+2122,0,Value / light shoppers
+2123,0,Value / light shoppers
+2124,1,High-value shoppers
+2125,0,Value / light shoppers
+2126,0,Value / light shoppers
+2127,0,Value / light shoppers
+2128,1,High-value shoppers
+2129,1,High-value shoppers
+2130,0,Value / light shoppers
+2131,1,High-value shoppers
+2132,0,Value / light shoppers
+2133,0,Value / light shoppers
+2134,0,Value / light shoppers
+2135,1,High-value shoppers
+2136,1,High-value shoppers
+2137,1,High-value shoppers
+2138,0,Value / light shoppers
+2139,0,Value / light shoppers
+2140,1,High-value shoppers
+2141,0,Value / light shoppers
+2142,0,Value / light shoppers
+2143,0,Value / light shoppers
+2144,1,High-value shoppers
+2145,0,Value / light shoppers
+2146,0,Value / light shoppers
+2147,1,High-value shoppers
+2148,1,High-value shoppers
+2149,1,High-value shoppers
+2150,1,High-value shoppers
+2151,0,Value / light shoppers
+2152,1,High-value shoppers
+2153,1,High-value shoppers
+2154,1,High-value shoppers
+2155,0,Value / light shoppers
+2156,1,High-value shoppers
+2157,0,Value / light shoppers
+2158,0,Value / light shoppers
+2159,0,Value / light shoppers
+2160,0,Value / light shoppers
+2161,0,Value / light shoppers
+2162,0,Value / light shoppers
+2163,0,Value / light shoppers
+2164,0,Value / light shoppers
+2165,1,High-value shoppers
+2166,1,High-value shoppers
+2167,1,High-value shoppers
+2168,0,Value / light shoppers
+2169,1,High-value shoppers
+2170,0,Value / light shoppers
+2171,0,Value / light shoppers
+2172,0,Value / light shoppers
+2173,0,Value / light shoppers
+2174,0,Value / light shoppers
+2175,1,High-value shoppers
+2176,0,Value / light shoppers
+2177,1,High-value shoppers
+2178,1,High-value shoppers
+2179,1,High-value shoppers
+2180,0,Value / light shoppers
+2181,1,High-value shoppers
+2182,0,Value / light shoppers
+2183,0,Value / light shoppers
+2184,1,High-value shoppers
+2185,0,Value / light shoppers
+2186,0,Value / light shoppers
+2187,0,Value / light shoppers
+2188,0,Value / light shoppers
+2189,1,High-value shoppers
+2190,0,Value / light shoppers
+2191,1,High-value shoppers
+2192,0,Value / light shoppers
+2193,0,Value / light shoppers
+2194,1,High-value shoppers
+2195,1,High-value shoppers
+2196,1,High-value shoppers
+2197,0,Value / light shoppers
+2198,0,Value / light shoppers
+2199,0,Value / light shoppers
+2200,1,High-value shoppers
+2201,0,Value / light shoppers
+2202,0,Value / light shoppers
+2203,1,High-value shoppers
+2204,0,Value / light shoppers
+2205,1,High-value shoppers
+2206,1,High-value shoppers
+2207,1,High-value shoppers
+2208,1,High-value shoppers
+2209,1,High-value shoppers
+2210,0,Value / light shoppers
+2211,1,High-value shoppers
+2212,1,High-value shoppers
+2213,0,Value / light shoppers
+2214,1,High-value shoppers
+2215,1,High-value shoppers
+2216,1,High-value shoppers
+2217,1,High-value shoppers
+2218,1,High-value shoppers
+2219,0,Value / light shoppers
+2220,0,Value / light shoppers
+2221,0,Value / light shoppers
+2222,1,High-value shoppers
+2223,0,Value / light shoppers
+2224,0,Value / light shoppers
+2225,0,Value / light shoppers
+2226,1,High-value shoppers
+2227,0,Value / light shoppers
+2228,0,Value / light shoppers
+2229,0,Value / light shoppers
+2230,0,Value / light shoppers
+2231,0,Value / light shoppers
+2232,1,High-value shoppers
+2233,1,High-value shoppers
+2234,0,Value / light shoppers
+2235,0,Value / light shoppers
+2236,1,High-value shoppers
+2237,1,High-value shoppers
